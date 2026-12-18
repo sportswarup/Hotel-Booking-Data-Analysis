@@ -1,7 +1,0 @@
-PayerID,PayerName,PayerCategory,ReimbursementRate
-1,Star Health Insurance,Insurance,0.55
-2,HDFC Ergo,Insurance,0.7
-3,Ayushman Bharat,Govt,0.3
-4,Self Pay / Cash,Cash,1.0
-5,Corporate - TCS,Corporate,0.8
-6,Corporate - Infosys,Corporate,0.8
