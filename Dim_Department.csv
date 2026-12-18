@@ -1,0 +1,13 @@
+DepartmentID,DepartmentName,DepartmentType,BaseCost
+1,Cardiology,Critical,8000
+2,Oncology,Critical,12000
+3,Orthopedics,Surgical,6500
+4,Pediatrics,General,2500
+5,Neurology,Critical,9000
+6,General Medicine,General,1500
+7,Gynecology,Surgical,5000
+8,Emergency,Critical,4000
+9,Dermatology,OPD,1200
+10,ENT,OPD,1800
+11,Gastroenterology,Surgical,5500
+12,Nephrology,Critical,8500

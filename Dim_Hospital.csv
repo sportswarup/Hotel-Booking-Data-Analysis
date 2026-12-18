@@ -1,0 +1,9 @@
+HospitalID,HospitalName,City,State,Region,Tier,BedCount
+1,MediCare Plus Central,Bengaluru,Karnataka,South,Tier-1,182
+2,MediCare Plus Whitefield,Bengaluru,Karnataka,South,Tier-1,350
+3,MediCare Plus Hyderabad,Hyderabad,Telangana,South,Tier-1,186
+4,MediCare Plus Chennai,Chennai,Tamil Nadu,South,Tier-1,151
+5,MediCare Plus Pune,Pune,Maharashtra,West,Tier-2,268
+6,MediCare Plus Mumbai,Mumbai,Maharashtra,West,Tier-1,100
+7,MediCare Plus Delhi,New Delhi,Delhi,North,Tier-1,182
+8,MediCare Plus Kochi,Kochi,Kerala,South,Tier-2,201

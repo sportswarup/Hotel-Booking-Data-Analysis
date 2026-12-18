@@ -1,0 +1,121 @@
+DoctorID,DoctorName,Specialty,DepartmentID,PrimaryHospitalID,Seniority,YearsExperience,ConsultationFee,HireDate
+1,Dr. Aryan Maharaj,Gastroenterologist,11,2,Junior,6,700,2015-12-04
+2,Dr. Liam Chaudry,Pediatrician,4,3,Senior,20,500,2023-04-09
+3,Dr. Pahal Balay,ENT Specialist,10,7,Junior,3,700,2012-04-07
+4,Dr. Tejas Kaul,Pediatrician,4,1,Mid,14,1200,2020-05-10
+5,Dr. Rushil Saini,Pediatrician,4,8,Mid,6,700,2015-07-05
+6,Dr. Arunima Ahuja,Nephrologist,12,7,Mid,8,700,2024-09-01
+7,Dr. Pahal Oak,Physician,6,2,Junior,3,900,2016-06-26
+8,Dr. Tanveer Nayar,Physician,6,5,Senior,19,1500,2013-07-01
+9,Dr. Lajita Chatterjee,Oncologist,2,7,Junior,6,2000,2017-11-12
+10,Dr. Aishani Bassi,ENT Specialist,10,6,Mid,7,500,2024-03-04
+11,Dr. Jeet Radhakrishnan,Gastroenterologist,11,4,Senior,13,700,2013-02-05
+12,Dr. Janaki Handa,Oncologist,2,7,Mid,11,700,2023-09-30
+13,Dr. Chakradev Kari,Physician,6,6,Junior,6,2000,2024-11-28
+14,Dr. Fariq Kaul,Gastroenterologist,11,2,Senior,14,1500,2013-06-23
+15,Dr. Arunima Setty,Nephrologist,12,4,Junior,8,900,2022-07-29
+16,Dr. Nicholas Prabhakar,Gastroenterologist,11,4,Senior,12,700,2017-10-20
+17,Dr. Amara Bora,Cardiologist,1,6,Mid,7,700,2022-02-14
+18,Dr. Yash Gade,ENT Specialist,10,6,Junior,9,1200,2019-08-16
+19,Dr. Anamika Kanda,Gastroenterologist,11,8,Junior,4,700,2023-05-29
+20,Dr. Daksh Karnik,Nephrologist,12,5,Senior,18,1500,2025-09-27
+21,Dr. Diya Rattan,Gynecologist,7,6,Junior,4,1500,2016-04-24
+22,Dr. Siddharth Murty,ER Physician,8,2,Senior,13,700,2015-05-18
+23,Dr. Meghana Shanker,Gastroenterologist,11,3,Senior,18,1500,2014-03-10
+24,Dr. Liam Koshy,Oncologist,2,7,Mid,13,1500,2024-06-07
+25,Dr. Priya Rastogi,Neurologist,5,1,Senior,13,2000,2017-12-01
+26,Dr. Lakshit Upadhyay,Dermatologist,9,5,Senior,17,500,2020-02-26
+27,Dr. Champak Choudhary,Neurologist,5,7,Junior,2,2000,2014-05-11
+28,Dr. Pahal Bhatt,Nephrologist,12,5,Consultant,22,1500,2018-04-21
+29,Dr. Upadhriti Wadhwa,Oncologist,2,5,Senior,20,1500,2016-01-14
+30,Dr. Ishwar Yadav,Pediatrician,4,3,Mid,8,1500,2024-07-13
+31,Dr. Harini Choudhury,Dermatologist,9,1,Mid,13,500,2016-10-01
+32,Dr. Nakul Setty,Oncologist,2,6,Consultant,24,700,2011-10-25
+33,Dr. Xiti Gokhale,Cardiologist,1,4,Consultant,21,500,2020-05-24
+34,Dr. Chanchal Tripathi,Nephrologist,12,8,Senior,20,700,2022-02-13
+35,Dr. Michael Prakash,Orthopedic Surgeon,3,8,Consultant,22,900,2024-09-24
+36,Dr. Aadi Naik,Dermatologist,9,7,Consultant,28,2000,2020-01-27
+37,Dr. Isaac Patil,Nephrologist,12,4,Senior,18,2000,2025-06-26
+38,Dr. Wriddhish Bhardwaj,Gastroenterologist,11,6,Mid,14,1200,2015-11-09
+39,Dr. Frederick Sunder,Oncologist,2,4,Junior,7,500,2025-08-22
+40,Dr. Jeremiah Dave,ENT Specialist,10,4,Mid,6,500,2022-12-25
+41,Dr. Noah Lanka,Nephrologist,12,1,Junior,2,900,2020-09-25
+42,Dr. Siddharth Zacharia,Oncologist,2,4,Mid,13,700,2024-08-10
+43,Dr. Devika Rastogi,Dermatologist,9,3,Senior,19,700,2023-03-09
+44,Dr. Raksha Varughese,ER Physician,8,7,Junior,3,2000,2019-06-10
+45,Dr. Yug Kar,Gynecologist,7,6,Mid,13,2000,2012-11-05
+46,Dr. Ansh Karpe,Cardiologist,1,2,Junior,7,500,2021-10-08
+47,Dr. Abhimanyu Bobal,Pediatrician,4,4,Junior,9,700,2023-10-20
+48,Dr. Veer Bir,Gynecologist,7,3,Mid,9,500,2012-04-17
+49,Dr. Ekavir Varkey,ER Physician,8,2,Junior,10,500,2015-10-22
+50,Dr. Vedika Kala,Oncologist,2,4,Junior,9,1200,2020-12-06
+51,Dr. Urvashi Kibe,Pediatrician,4,7,Consultant,22,1200,2025-02-08
+52,Dr. Niharika Gupta,Cardiologist,1,7,Mid,13,900,2013-05-13
+53,Dr. Raagini Pandya,Gynecologist,7,8,Junior,6,700,2018-12-19
+54,Dr. Unni Bhagat,Cardiologist,1,1,Senior,12,500,2023-03-20
+55,Dr. Darsh Rau,ENT Specialist,10,8,Mid,14,700,2024-02-23
+56,Dr. Ikbal Kothari,Cardiologist,1,2,Consultant,21,1500,2015-01-07
+57,Dr. Saumya Dey,Oncologist,2,4,Mid,9,1500,2018-12-08
+58,Dr. Arya Shere,ENT Specialist,10,1,Senior,18,2000,2016-01-04
+59,Dr. Saanvi Chaudhari,ENT Specialist,10,6,Consultant,23,2000,2012-08-14
+60,Dr. Girik Khalsa,Nephrologist,12,6,Junior,8,700,2014-08-03
+61,Dr. Vedika Srivastava,Gastroenterologist,11,5,Mid,7,500,2015-05-25
+62,Dr. Daniel Gala,ER Physician,8,2,Junior,5,1500,2018-03-16
+63,Dr. Madhavi Lanka,Neurologist,5,3,Consultant,21,700,2025-02-05
+64,Dr. Bhavika Sampath,Physician,6,5,Junior,10,2000,2023-08-11
+65,Dr. Mohammed Gupta,Neurologist,5,1,Senior,20,900,2016-10-21
+66,Dr. Dalbir Bhat,Gastroenterologist,11,2,Consultant,22,900,2024-06-25
+67,Dr. Dakshesh Bedi,Oncologist,2,2,Senior,14,900,2021-09-11
+68,Dr. Yadavi Wali,Neurologist,5,4,Senior,15,2000,2014-06-09
+69,Dr. Yashoda Buch,Gastroenterologist,11,5,Mid,10,500,2014-12-02
+70,Dr. Ekansh Keer,Oncologist,2,7,Senior,12,500,2018-08-17
+71,Dr. Yatin Baral,Physician,6,3,Senior,16,700,2022-04-18
+72,Dr. Oni Virk,Nephrologist,12,8,Mid,12,1500,2017-02-20
+73,Dr. Samarth Murthy,Cardiologist,1,2,Junior,4,1500,2015-10-27
+74,Dr. Meghana Deep,Cardiologist,1,6,Mid,8,1200,2023-03-09
+75,Dr. Tanvi Mutti,Orthopedic Surgeon,3,1,Mid,6,900,2024-07-19
+76,Dr. Aditya Shanker,Pediatrician,4,4,Senior,17,1500,2022-04-29
+77,Dr. Ethan Yogi,Gynecologist,7,3,Consultant,23,700,2015-05-21
+78,Dr. Kevin Palla,Orthopedic Surgeon,3,7,Junior,7,1200,2012-12-05
+79,Dr. Kala Mane,Gastroenterologist,11,4,Mid,7,1200,2014-06-11
+80,Dr. Chasmum Wadhwa,Cardiologist,1,8,Junior,9,900,2011-11-22
+81,Dr. Hemang Desai,Neurologist,5,4,Junior,5,1200,2016-04-04
+82,Dr. Hredhaan Dugal,Physician,6,5,Consultant,24,900,2016-05-23
+83,Dr. Shivansh Oza,Gastroenterologist,11,7,Senior,20,900,2015-03-23
+84,Dr. Yashasvi Suresh,Cardiologist,1,2,Consultant,24,700,2016-01-12
+85,Dr. George Sampath,ENT Specialist,10,5,Junior,8,900,2016-06-19
+86,Dr. Aarush Nath,Nephrologist,12,6,Mid,14,500,2024-11-16
+87,Dr. Adweta Edwin,Gynecologist,7,4,Mid,12,500,2024-05-14
+88,Dr. Prisha Andra,Dermatologist,9,4,Mid,7,2000,2013-08-30
+89,Dr. Manthan Banik,Physician,6,6,Senior,13,2000,2018-01-15
+90,Dr. Qushi Datta,Neurologist,5,5,Senior,17,1200,2012-06-20
+91,Dr. Janya Baral,Nephrologist,12,5,Mid,9,1200,2017-11-05
+92,Dr. Zaid Chauhan,Gastroenterologist,11,7,Senior,14,1500,2017-10-10
+93,Dr. Mohammed Khalsa,ENT Specialist,10,5,Mid,6,900,2014-07-10
+94,Dr. Nitara Bakshi,Neurologist,5,4,Mid,11,1200,2014-10-23
+95,Dr. Nisha Kothari,ER Physician,8,8,Senior,20,1200,2016-04-18
+96,Dr. Hritik Raja,Nephrologist,12,3,Senior,16,1500,2012-06-01
+97,Dr. Tristan Iyengar,Gastroenterologist,11,6,Junior,5,2000,2025-08-26
+98,Dr. Inaya Mody,Neurologist,5,4,Senior,14,500,2025-09-19
+99,Dr. Udant Bajwa,Cardiologist,1,4,Consultant,21,1200,2022-12-27
+100,Dr. Mohini Narasimhan,Gynecologist,7,4,Senior,18,1200,2016-07-01
+101,Dr. Arya Panchal,Gynecologist,7,4,Junior,2,500,2022-09-03
+102,Dr. Garima Bala,Gynecologist,7,4,Junior,10,1200,2013-09-20
+103,Dr. Pranav Lanka,Cardiologist,1,4,Consultant,21,1200,2012-05-29
+104,Dr. Radha Pai,Orthopedic Surgeon,3,8,Senior,20,1500,2024-02-26
+105,Dr. Rajata Vaidya,Physician,6,8,Senior,20,1200,2013-09-22
+106,Dr. Ranveer Kumar,Dermatologist,9,8,Consultant,27,1200,2012-07-06
+107,Dr. Aarav Venkatesh,Neurologist,5,4,Senior,16,1500,2025-06-24
+108,Dr. Januja Sankar,ER Physician,8,4,Mid,7,2000,2012-12-12
+109,Dr. Dipta Dash,Neurologist,5,4,Mid,11,1500,2024-01-02
+110,Dr. Yashica More,Oncologist,2,3,Junior,8,2000,2023-02-07
+111,Dr. Eta Rau,Orthopedic Surgeon,3,4,Junior,8,900,2023-08-15
+112,Dr. Joshua Handa,Dermatologist,9,8,Mid,9,1200,2018-11-29
+113,Dr. Owen Mitra,Gynecologist,7,1,Consultant,26,1200,2018-09-01
+114,Dr. Daksha Mangat,Cardiologist,1,6,Mid,12,1200,2015-05-03
+115,Dr. Ekanta Shroff,Dermatologist,9,4,Mid,10,1200,2019-04-11
+116,Dr. Tanay Vaidya,ER Physician,8,1,Mid,12,2000,2019-10-23
+117,Dr. Frado Mander,Orthopedic Surgeon,3,8,Consultant,28,500,2020-07-11
+118,Dr. Girik Keer,Gynecologist,7,1,Junior,8,700,2023-03-16
+119,Dr. Umang Issac,ER Physician,8,3,Junior,8,900,2014-04-07
+120,Dr. Chakradhar Konda,Pediatrician,4,8,Mid,12,900,2019-11-04
